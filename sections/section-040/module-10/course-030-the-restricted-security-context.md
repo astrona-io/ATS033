@@ -27,8 +27,6 @@ The drawing shows which fields of the manifest below sit at pod level and which 
 
 Now put these fields into one pod. Select the environment:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-01" || exit 1

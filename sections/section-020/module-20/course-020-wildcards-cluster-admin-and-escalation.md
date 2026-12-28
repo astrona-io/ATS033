@@ -22,8 +22,6 @@ The built-in group `system:masters` has the same power and bypasses RBAC complet
 
 A wide binding is easiest to understand when you measure it, so this section creates one, tests it and then replaces it. First, point `kubectl` at the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-02" || exit 1

@@ -37,8 +37,6 @@ The drawing shows the check of the kubelet and then the check of the runtime. On
 
 Now select a profile in a real pod. The playground is a virtual machine (VM) that runs a one-node Kubernetes 1.35 cluster built with kubeadm, and its kernel has AppArmor enabled. Open a shell on the VM from your own machine. You are then the user `student`, and `kubectl` points to the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-040-03
 ```

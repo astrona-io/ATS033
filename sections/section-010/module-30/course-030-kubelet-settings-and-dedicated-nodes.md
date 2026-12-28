@@ -18,8 +18,6 @@ The drawing shows the path of a request through the kubelet's checks. Port 10250
 
 Now check these settings on a node. Select the environment, define the helper, and read the three settings from the control-plane node:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-010-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-010-03" || exit 1

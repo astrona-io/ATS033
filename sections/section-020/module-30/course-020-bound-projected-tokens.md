@@ -30,8 +30,6 @@ You can ask the kubelet for an extra token, with your own lifetime and audience.
 
 Select the playground first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-03" || exit 1

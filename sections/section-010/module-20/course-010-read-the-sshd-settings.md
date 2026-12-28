@@ -20,8 +20,6 @@ The drawing shows the reading order on the playground node: the drop-in file `50
 
 You can see this rule at work on the playground. The playground is one Ubuntu 24.04 virtual machine (VM) that is a single Kubernetes node. It runs a real SSH daemon, and an old image build left extra lines in its configuration. Open a shell on the VM and confirm that `kubectl` points at this playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-010-02
 kubectl config current-context

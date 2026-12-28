@@ -45,8 +45,6 @@ The drawing shows the order of hardening. You remove `privileged`, shrink the ca
 
 Now see the three controls on running processes. The playground is a virtual machine (VM) with a one-node Kubernetes 1.35 cluster. Open a shell on it from your own machine. You are then the user `student`, and `kubectl` points to the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-040-03
 ```

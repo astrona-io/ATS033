@@ -29,8 +29,6 @@ The node carries a seeded service named `training-extra.service`. It plays the r
 
 Open a shell on the VM and confirm that `kubectl` points at this playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-010-01
 kubectl config current-context

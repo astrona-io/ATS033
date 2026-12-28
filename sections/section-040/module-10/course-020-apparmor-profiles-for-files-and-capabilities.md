@@ -62,8 +62,6 @@ The drawing shows where a pod stops. The node must support AppArmor, and a `Loca
 
 Before you write a profile, check whether the playground can use one. Select the environment and define the helper `run_on_node`, which runs a command inside the node container:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-01" || exit 1

@@ -32,8 +32,6 @@ The drawing shows that the node itself does the forwarding. This has a consequen
 
 Now look at the playground. Start with an inventory: select the environment, then list the type and the node ports of every Service in the cluster. The option `-o custom-columns` prints only the fields that you name.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-02" || exit 1

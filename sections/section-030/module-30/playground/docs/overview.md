@@ -6,8 +6,6 @@ exam_objectives:
 
 The playground is a VM (virtual machine) that runs a one-node Kubernetes cluster built with kubeadm. The node is the control plane and also runs the pods. Open a shell on the VM and check that kubectl uses the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-030-03
 kubectl config current-context

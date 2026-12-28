@@ -32,8 +32,6 @@ The drawing shows that the binding, not the role, decides the scope: a RoleBindi
 
 The playground has a `shuttle` pod and a `probe` Deployment in `starfleet`. A reporting tool needs to read the configuration in one ConfigMap, not in all of them. First, point `kubectl` at the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-02" || exit 1

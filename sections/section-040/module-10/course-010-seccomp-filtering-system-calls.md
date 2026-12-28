@@ -47,8 +47,6 @@ You can see the result of these rules inside a running container. Every process 
 
 Select the environment first, and then start two pods that differ only in their profile:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-01" || exit 1

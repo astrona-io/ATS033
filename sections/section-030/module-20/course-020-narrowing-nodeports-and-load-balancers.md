@@ -34,8 +34,6 @@ Which component enforces the list depends on the platform. So the field is only 
 
 Now try both fields in the playground. It already has the `probe-edge` Service of type `LoadBalancer`. Select the environment and read the fields of that Service:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-02" || exit 1

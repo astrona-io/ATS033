@@ -24,8 +24,6 @@ The drawing shows two allowed paths and one rejected path. A caller on the third
 
 Now check how the playground runs etcd. Open a shell on the playground VM (virtual machine) and check that `kubectl` uses the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-030-03
 kubectl config current-context

@@ -22,8 +22,6 @@ Two more commands matter. `systemctl daemon-reload` makes systemd read the unit 
 
 The playground is one Ubuntu 24.04 virtual machine (VM) that is a single Kubernetes node. It carries a seeded service, `training-extra.service`, that runs `/bin/sleep 3600` and has no purpose in the cluster. Open a shell on the VM and confirm that `kubectl` points at this playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-010-01
 kubectl config current-context

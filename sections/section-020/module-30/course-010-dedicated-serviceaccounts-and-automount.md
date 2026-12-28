@@ -20,8 +20,6 @@ This matters for security. Any process in the container that can read the `token
 
 To see this in a real pod, start with a workload that sets nothing. Select the playground first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-03" || exit 1

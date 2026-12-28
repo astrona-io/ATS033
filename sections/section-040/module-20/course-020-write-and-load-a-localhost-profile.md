@@ -74,8 +74,6 @@ python3 -m json.tool block-rename.json
 
 The file is ready on your machine, but the kubelet reads it only from the node. Select the environment and name the node. The node is a Podman container, so `podman exec` runs a command inside it, and `podman cp` copies a file into it.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-02" || exit 1
