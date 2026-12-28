@@ -27,8 +27,6 @@ An Ingress controller is the usual replacement for many NodePorts. It gives one 
 
 The first step in any review is a list of what is exposed today. Select the environment and list every Service with its type and node ports. The `custom-columns` output prints only the fields you choose. The command leaves out `--no-headers`, so the column titles stay:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-01" || exit 1

@@ -25,8 +25,6 @@ Running processes add one more detail. A running process keeps the groups it sta
 
 Now try it. Open a shell on the playground VM. The VM is the only node of the cluster, so the account commands run on the node itself. They need `root`, so they run with `sudo`:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-020-01
 kubectl config current-context

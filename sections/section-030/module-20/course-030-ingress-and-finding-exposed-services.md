@@ -20,8 +20,6 @@ This is a gain only if the other Services stay closed. An Ingress does not remov
 
 The playground has no Ingress controller, which makes it a good place to see what the object does on its own. Select the environment:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-02" || exit 1

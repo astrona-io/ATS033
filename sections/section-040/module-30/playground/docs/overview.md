@@ -6,8 +6,6 @@ exam_objectives:
 
 The playground is a virtual machine (VM) that runs a one-node Kubernetes 1.35 cluster built with kubeadm. Its kernel has AppArmor enabled. This environment is separate from the graded labs. Open a shell on the VM from your own machine:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-040-03
 ```

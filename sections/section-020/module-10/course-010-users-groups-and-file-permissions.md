@@ -26,8 +26,6 @@ The drawing shows that exactly one set of bits applies. So a file with mode `064
 
 Now look at the real files. Open a shell on the playground VM. The VM is the only node of the cluster, so the commands run on the node itself. The second command confirms that `kubectl` uses the cluster of this playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-020-01
 kubectl config current-context

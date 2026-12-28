@@ -17,8 +17,6 @@ The drawing shows both fixes on the playground objects. The RoleBinding gives `d
 
 Select the playground first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-03" || exit 1

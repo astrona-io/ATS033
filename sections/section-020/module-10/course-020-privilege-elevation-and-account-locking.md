@@ -37,8 +37,6 @@ Save narrow rules as separate files in `/etc/sudoers.d`. Then each grant has an 
 
 With the rules in mind, look at the real node. Open a shell on the playground VM. The VM is the only node of the cluster, so the commands run on the node itself:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-020-01
 kubectl config current-context

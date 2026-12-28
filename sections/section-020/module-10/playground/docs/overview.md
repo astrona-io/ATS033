@@ -6,8 +6,6 @@ exam_objectives:
 
 This playground is a virtual machine (VM) that runs a one-node Kubernetes cluster built with kubeadm, so the VM is the node. The task is to give the account `training-reader` read access to one report file, without making the file public and without giving the account root. Open a shell on the VM and confirm the cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-020-01
 kubectl config current-context

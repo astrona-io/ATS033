@@ -24,8 +24,6 @@ One more component needs a check. The **kubelet** is the node agent that starts 
 
 The playground is one Ubuntu 24.04 virtual machine (VM) that is a single Kubernetes node. Open a shell on the VM and confirm that `kubectl` points at this playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-010-01
 kubectl config current-context

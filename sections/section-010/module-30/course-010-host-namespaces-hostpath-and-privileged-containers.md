@@ -36,8 +36,6 @@ The risk is not the same for each field. `privileged: true` and a `hostPath` of 
 
 The `beacon` Deployment of the playground already uses some of these fields. For a clean look at two of them, create a short-lived pod that uses only `hostPID` and `hostNetwork`. Select the environment first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-010-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-010-03" || exit 1

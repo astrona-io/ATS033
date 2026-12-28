@@ -26,8 +26,6 @@ The drawing shows the three levels on the left and the three modes on the right.
 
 Before you set a label for real, you can test it. A server-side dry run of the label command shows what would break without changing the namespace. Run the dry run against the `starfleet` namespace, which holds the `beacon` Deployment with host access:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-010-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-010-03" || exit 1

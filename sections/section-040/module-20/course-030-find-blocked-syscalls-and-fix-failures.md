@@ -16,8 +16,6 @@ The kubelet reports it, because it resolves `localhostProfile` against `/var/lib
 
 Select the environment:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-02" || exit 1

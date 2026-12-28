@@ -14,8 +14,6 @@ A fourth tool, `augenrules`, builds one rule file from many small rule files, as
 
 The commands run on the playground VM, which is the only node of the cluster. Audit rules belong to root, so the commands run with `sudo`. Open a shell on the VM:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-020-01
 kubectl config current-context

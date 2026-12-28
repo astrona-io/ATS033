@@ -56,8 +56,6 @@ The cost of a filter is small. `RuntimeDefault` was designed to keep ordinary ap
 
 The rules are clearer when you see them on a real node. You will start three pods that differ only in the profile, and read the process state of each. Select the environment first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-02" || exit 1

@@ -6,8 +6,6 @@ exam_objectives:
 
 Use a host shell with the private kubeconfig for this module playground. A kubeconfig identifies the cluster and credentials used by kubectl, the Kubernetes command-line tool.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-03)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-03" || exit 1

@@ -20,8 +20,6 @@ The drawing shows the path of one question. The RBAC authorizer inside the API s
 
 To try it, point `kubectl` at the playground cluster first:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-020-02)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-020-02" || exit 1

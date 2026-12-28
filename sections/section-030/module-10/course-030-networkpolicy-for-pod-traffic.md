@@ -23,8 +23,6 @@ An empty `podSelector: {}` selects every pod in the namespace. A policy with tha
 
 Start with the open network, so you can see what a policy changes. Select the environment. The `probe` pods listen on container port 8080, and the `probe` Service maps port 80 to it. Send a request from each client pod: `shuttle` is in `starfleet`, and `drifter` is in `outpost`.
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-01" || exit 1

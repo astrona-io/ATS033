@@ -21,8 +21,6 @@ The drawing shows the order of the checks: a deny match or a missing allow list 
 
 Before you add an allow list, close the root login and look at where a new line can go. The playground is one Ubuntu 24.04 virtual machine (VM) that is a single Kubernetes node with a real SSH daemon. Its daemon still allows root login and every account. Open a shell on the VM and confirm that `kubectl` points at this playground:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-010-02
 kubectl config current-context

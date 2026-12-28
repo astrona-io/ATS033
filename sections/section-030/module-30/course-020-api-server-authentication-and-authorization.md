@@ -41,8 +41,6 @@ Load balancers and bootstrap tools use these paths. That is the reason the defau
 
 Now check the real settings. Open a shell on the playground VM (virtual machine) and check that `kubectl` uses the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-030-03
 kubectl config current-context

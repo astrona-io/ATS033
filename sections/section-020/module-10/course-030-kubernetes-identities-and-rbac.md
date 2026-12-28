@@ -27,8 +27,6 @@ The drawing shows that the ServiceAccount has no permission by itself. The RoleB
 
 Now build the three objects from the drawing. Open a shell on the playground VM. The VM is the only node of the cluster. The `student` user there has a kubeconfig file with administrator access, so `kubectl` works without extra setup:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-020-01
 kubectl config current-context

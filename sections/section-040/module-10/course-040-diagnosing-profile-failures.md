@@ -15,8 +15,6 @@ Profile failures fall into two kinds, and each kind leaves its evidence in a dif
 
 For the first kind, the first tool is the event list of the pod. An event is a short record that a Kubernetes component, such as the kubelet, writes about an object. Select the environment:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-040-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-040-01" || exit 1

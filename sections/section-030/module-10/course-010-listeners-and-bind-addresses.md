@@ -32,8 +32,6 @@ The drawing compares the two failures. When you debug exposure, the error points
 
 Now you can see a wide listener for yourself. First, select the environment and read the node's address, which the test requests use:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-01" || exit 1

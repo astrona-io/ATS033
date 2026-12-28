@@ -42,8 +42,6 @@ The drawing shows the two layers one after the other. A well-run cluster uses bo
 
 Now look at the real node. Open a shell on the playground VM (virtual machine) and check that `kubectl` uses the playground cluster:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 astrona ssh astro-ats-033-playground-030-03
 kubectl config current-context

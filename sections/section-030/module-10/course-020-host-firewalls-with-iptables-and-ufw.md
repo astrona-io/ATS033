@@ -34,8 +34,6 @@ The drawing shows that rule order matters, and that the chain policy only applie
 
 Before you add a rule, look at what is already there. Kubernetes components, mainly kube-proxy, add many rules to a node. Select the environment and read the `INPUT` chain without changing anything:
 
-<!-- astrona:playground:renew -->
-
 ```sh
 export KUBECONFIG="$(astrona kubeconfig ats-033-playground-030-01)"
 test "$(kubectl config current-context)" = "kind-astro-ats-033-playground-030-01" || exit 1
